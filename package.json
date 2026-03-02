@@ -1,0 +1,22 @@
+{
+  "name": "gcr-ap",
+  "version": "1.0.0",
+  "description": "Aplicacion de github action para despliegue de api en GCR",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/juanvargas-bpsmart/gcr-ap.git"
+  },
+  "author": "Juan Vargas",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/juanvargas-bpsmart/gcr-ap/issues"
+  },
+  "homepage": "https://github.com/juanvargas-bpsmart/gcr-ap#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
