@@ -2,7 +2,7 @@
 FROM node:20-slim 
 
 # WORKDIR /usr/src/app
-WORKDIR /
+WORKDIR /usr/src/app
 
 # Copia archivos de dependencias
 COPY package*.json ./

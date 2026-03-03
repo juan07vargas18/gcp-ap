@@ -19,12 +19,11 @@ jobs:
       contents: 'read'
       id-tokem: 'write'
 
-####hasta aca
     steps:
       - name: Checkout code
         uses: actions/checkout@v4
 
-      - name: Autentificacion en Google Cloud
+      - name: Autentificacion Google Cloud
         uses: google-github-actions/auth@v2
         with:
           credentials_json: ${{ secrets.GCP_SA_KEY }}
